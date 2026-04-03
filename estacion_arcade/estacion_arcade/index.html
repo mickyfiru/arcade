@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estación Arcade | ¡Tu entretenimiento total!</title>
+  <link rel="stylesheet" href="pagina/css/estilos.css" />
+</head>
+<body>
+  <header class="barra-superior">
+    <div class="contenedor">
+      <h1>Estacion Arcade - ¡Tu entretenimiento total!</h1>
+    </div>
+  </header>
+
+  <main class="contenedor principal">
+    <section>
+      <h2>Juegos de la semana</h2>
+      <div class="grid-videos">
+        <article class="tarjeta-video">
+          <video controls preload="metadata">
+            <source src="pagina/videos/witcher4.mp4" type="video/mp4" />
+            Tu navegador no soporta videos HTML5.
+          </video>
+        </article>
+
+        <article class="tarjeta-video">
+          <video controls preload="metadata">
+            <source src="pagina/videos/gta6.mp4" type="video/mp4" />
+            Tu navegador no soporta videos HTML5.
+          </video>
+        </article>
+
+        <article class="tarjeta-video">
+          <div class="contenedor-iframe">
+            <iframe
+              src="https://www.youtube.com/embed/sjxLF4IYnJc"
+              title="Trailer"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Nuestros productos</h2>
+      <div class="grid-productos">
+        <article class="tarjeta-producto">
+          <img src="pagina/imagenes/xbox.jpg" alt="Consola Xbox con Nintendo Switch encima" />
+          <div class="info-producto">
+            <h3>Zona Xbox</h3>
+            <p>Descubre videojuegos, accesorios y novedades para Xbox.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta-producto">
+          <img src="pagina/imagenes/switch.jpg" alt="Consola Nintendo Switch" />
+          <div class="info-producto">
+            <h3>Zona Nintendo</h3>
+            <p>Encuentra títulos exclusivos y productos destacados para Switch.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta-producto">
+          <img src="pagina/imagenes/playstation.png" alt="Consola PlayStation 5 con control" />
+          <div class="info-producto">
+            <h3>Zona PlayStation</h3>
+            <p>Revisa lanzamientos, consolas y accesorios para PS5.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion-contacto">
+      <h2>Contacto</h2>
+      <form class="formulario-contacto" action="gracias.html" method="get">
+        <div class="campo-formulario">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" minlength="2" required />
+        </div>
+
+        <div class="campo-formulario">
+          <label for="apellido">Apellido:</label>
+          <input type="text" id="apellido" name="apellido" minlength="2" required />
+        </div>
+
+        <div class="campo-formulario">
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required />
+        </div>
+
+        <div class="campo-formulario">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="4" minlength="10" required></textarea>
+        </div>
+
+        <button type="submit" class="boton-enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <p>&copy; 2026 Estacion Arcade. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
